@@ -19,7 +19,7 @@ i make desktop apps and tools for games. most of my time goes into **Zenith**, a
   </a>
 </p>
 
-the window is drawn in rust and [slint](https://slint.dev). about 30 MB of RAM with the window open, 20 from the tray. free and open source.
+the window is drawn in rust and [slint](https://slint.dev). about 9 MB of RAM with the window open, 7 from the tray. free and open source.
 
 [source](https://github.com/tonieninja/zenith-player) &nbsp;·&nbsp; [download](https://github.com/tonieninja/zenith-player/releases/latest) &nbsp;·&nbsp; [zenithplayer.me](https://zenithplayer.me) &nbsp;·&nbsp; [scoop](https://github.com/tonieninja/scoop-zenith)
 
